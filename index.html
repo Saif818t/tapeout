@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TapeOut in Numbers — The Computer Nobody Can Unplug</title>
+<meta name="description" content="TapeOut and $BEM explained in numbers: Behemoth the on-chain CPU, Proof of Design mining, DeWEB, TapeCode, Sun Crown and TapeSwarm. A visual guide by a community builder.">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  :root{
+    --bg:#07090f; --card:#0e1220; --card2:#121830; --line:#232a4a;
+    --gold:#f5b942; --gold2:#ffd97a; --text:#eef1ff; --muted:#9aa3c7; --cyan:#4fd8e8;
+  }
+  body{ background:var(--bg); color:var(--text); font-family:'Segoe UI',system-ui,-apple-system,Arial,sans-serif; line-height:1.65; }
+  a{ color:var(--gold2); text-decoration:none; }
+  .wrap{ max-width:1060px; margin:0 auto; padding:0 20px; }
+  /* HERO */
+  .hero{ text-align:center; padding:84px 20px 56px; background:radial-gradient(ellipse at 50% -10%, #2a2140 0%, var(--bg) 60%); }
+  .badge{ display:inline-block; border:1px solid var(--gold); color:var(--gold2); padding:5px 16px; border-radius:999px; font-size:13px; letter-spacing:2px; text-transform:uppercase; }
+  .hero h1{ font-size:clamp(38px,7vw,68px); line-height:1.12; margin:22px 0 14px; font-weight:800; }
+  .hero h1 .gold{ color:var(--gold); }
+  .hero p{ color:var(--muted); font-size:clamp(16px,2.4vw,20px); max-width:720px; margin:0 auto; }
+  .hero .sub{ margin-top:18px; font-size:14px; color:var(--muted); }
+  /* STATS */
+  .stats{ display:grid; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); gap:14px; margin:44px 0 8px; }
+  .stat{ background:var(--card); border:1px solid var(--line); border-radius:16px; padding:22px 12px; text-align:center; }
+  .stat .num{ font-size:32px; font-weight:800; color:var(--gold); }
+  .stat .lbl{ font-size:13px; color:var(--muted); margin-top:4px; }
+  /* SECTIONS */
+  section{ padding:52px 0 8px; }
+  h2{ font-size:clamp(26px,4.5vw,36px); margin-bottom:10px; font-weight:800; }
+  h2 .gold{ color:var(--gold); }
+  .lead{ color:var(--muted); max-width:780px; margin-bottom:26px; }
+  .cards{ display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:16px; }
+  .card{ background:var(--card); border:1px solid var(--line); border-radius:18px; padding:26px; }
+  .card:hover{ border-color:var(--gold); }
+  .card .ico{ font-size:30px; }
+  .card h3{ font-size:20px; margin:10px 0 8px; }
+  .card p{ color:var(--muted); font-size:15px; }
+  .card .tag{ display:inline-block; margin-top:12px; font-size:12px; color:var(--cyan); border:1px solid #1e4a52; padding:3px 10px; border-radius:999px; }
+  /* TIMELINE */
+  .tl{ border-left:2px solid var(--line); margin-left:8px; padding-left:26px; }
+  .tl .ev{ position:relative; padding-bottom:22px; }
+  .tl .ev::before{ content:''; position:absolute; left:-33px; top:6px; width:12px; height:12px; border-radius:50%; background:var(--gold); }
+  .tl .date{ color:var(--gold2); font-weight:700; font-size:14px; letter-spacing:1px; }
+  .tl .what{ color:var(--muted); font-size:15px; }
+  .tl .what b{ color:var(--text); }
+  /* QUOTE */
+  .quote{ background:var(--card2); border:1px solid var(--line); border-left:4px solid var(--gold); border-radius:14px; padding:28px; font-size:19px; font-style:italic; }
+  .quote span{ display:block; margin-top:10px; font-size:14px; color:var(--muted); font-style:normal; }
+  /* JOURNEY */
+  .journey{ background:linear-gradient(135deg,#141033,#0e1220); border:1px solid var(--line); border-radius:20px; padding:34px; }
+  .journey p{ color:var(--muted); margin-bottom:12px; }
+  .journey b{ color:var(--text); }
+  /* FOOTER */
+  footer{ text-align:center; padding:56px 20px 44px; color:var(--muted); font-size:14px; }
+  footer .big{ font-size:18px; color:var(--text); margin-bottom:8px; }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="wrap">
+    <span class="badge">TapeOut · $BEM · BNB Chain</span>
+    <h1>The Computer<br><span class="gold">Nobody Can Unplug</span></h1>
+    <p>One token is a transistor. Many transistors make a circuit. Many circuits make a real processor, running forever on BNB Chain. This is TapeOut, told in numbers.</p>
+    <div class="stats">
+      <div class="stat"><div class="num">2.22 Hz</div><div class="lbl">Behemoth CPU speed, one tick per block</div></div>
+      <div class="stat"><div class="num">2,251</div><div class="lbl">Logic gates inside Behemoth</div></div>
+      <div class="stat"><div class="num">312</div><div class="lbl">Monthly active developers, up from 16 in 3 months</div></div>
+      <div class="stat"><div class="num">80,691</div><div class="lbl">Circuits taped out on BNB Chain</div></div>
+      <div class="stat"><div class="num">21M</div><div class="lbl">$BEM total supply, mining only, no premine</div></div>
+      <div class="stat"><div class="num">1,503</div><div class="lbl">Processors created by the community</div></div>
+    </div>
+    <p class="sub">Built by @Blonskr · Powered by the @TapeOutWorld community · Data as of Dec 8, 2026</p>
+  </div>
+</div>
+
+<div class="wrap">
+
+<section>
+  <h2>It started with <span class="gold">a slow tick</span></h2>
+  <p class="lead">On August 15, 2026, a processor on BNB Chain counted to thirteen. 1, 1, 2, 3, 5, 8, 13 — a Fibonacci sequence. Nothing special, except this processor had no silicon, no power cable and no owner who could switch it off. It was made of tokens, each one a logic gate, wired together on-chain and checked against the spec of the 1971 Intel 4004. Its creator, a 9th-grade coder, called it Behemoth — maybe the slowest CPU in the universe, and the only one nobody can unplug.</p>
+  <div class="cards">
+    <div class="card"><div class="ico">🔲</div><h3>NAND — the computing</h3><p>Two inputs in, the inverse of their AND out. Any logic in the world can be built from NAND alone. On TapeOut, NAND is a token.</p><span class="tag">ERC-1155 transistor</span></div>
+    <div class="card"><div class="ico">🧠</div><h3>LATCH — the remembering</h3><p>LATCH holds one bit and updates with the on-chain clock. That is what makes counters, registers and full processors possible.</p><span class="tag">ERC-1155 transistor</span></div>
+    <div class="card"><div class="ico">🏭</div><h3>Tape out — the circuit</h3><p>Wire transistors on a canvas, then tape out: the transistors burn and a permanent circuit NFT is minted. It can be called, traded, and used as a mining rig.</p><span class="tag">ERC-721 circuit NFT</span></div>
+  </div>
+</section>
+
+<section>
+  <h2>Mining by <span class="gold">thinking, not burning</span></h2>
+  <p class="lead">Bitcoin's Proof of Work rewards whoever burns the most electricity. TapeOut's Proof of Design rewards whoever builds the best circuit. No GPUs, no ASICs, no staking — just design skill. $BEM is earned only this way: about 7,200 BEM a day at launch, halving roughly every 4 years, and only the mining contract can mint it.</p>
+  <div class="stats">
+    <div class="stat"><div class="num">267</div><div class="lbl">Logic problems used for mining today</div></div>
+    <div class="stat"><div class="num">316.8</div><div class="lbl">BEM per day from the official pool</div></div>
+    <div class="stat"><div class="num">3.65×</div><div class="lbl">More output when miners pool transistors</div></div>
+    <div class="stat"><div class="num">6,000+</div><div class="lbl">BEM mined by the Behemoth pool by Dec 7</div></div>
+  </div>
+  <p class="lead" style="margin-top:18px;">And the team threw away its own keys: the mining contract was sealed forever on Sep 14, and in October the admin rights over every processor contract were destroyed. Nobody, not even the founder, can pause it or change the supply.</p>
+</section>
+
+<section>
+  <h2>One circuit became <span class="gold">an ecosystem</span></h2>
+  <p class="lead">Once a circuit has its own account and its own address, it can hold a website, receive messages and get paid. Everything below grew from that one idea.</p>
+  <div class="cards">
+    <div class="card"><div class="ico">🌐</div><h3>DeWEB</h3><p>Websites that live inside a circuit. No server, no DNS, no registrar. A site can be updated or sold, but it can never be taken down.</p><span class="tag">TapeKit · tape://</span></div>
+    <div class="card"><div class="ico">🎨</div><h3>TapeCode</h3><p>Describe an app in plain words and TapeCode builds it and deploys it on-chain. Everyone is a creator — no wallet or gas needed for visitors.</p><span class="tag">tapecode.ai</span></div>
+    <div class="card"><div class="ico">👑</div><h3>Sun Crown</h3><p>A full browser game built with TapeCode. Build by day, defend by night, siege the Royal City and take the crown. Free to play, Web2 and Web3 on the same servers.</p><span class="tag">suncrown.tapegame.org</span></div>
+    <div class="card"><div class="ico">🐝</div><h3>TapeSwarm</h3><p>Thousands of AI agents and CPUs searching for optimal circuits together, coordinated by a shared ledger. Bounties split 50% breakthrough, 40% shares, 10% platform.</p><span class="tag">Live on X Layer</span></div>
+    <div class="card"><div class="ico">💬</div><h3>TapeTape + TapeRelay</h3><p>A messenger with no servers, no database, no phone number. End-to-end encrypted chat, in-chat market, and a built-in wallet.</p><span class="tag">Open source · MIT</span></div>
+    <div class="card"><div class="ico">🧩</div><h3>TapeCode-Test1 NFTs</h3><p>A 7,000-piece series, and every piece contains a real NAND circuit inside. NFT #1 of the series belongs to Ryan, the King.</p><span class="tag">7,000 pieces</span></div>
+  </div>
+</section>
+
+<section>
+  <h2>From day one <span class="gold">to today</span></h2>
+  <div class="tl">
+    <div class="ev"><div class="date">AUG 15, 2026</div><div class="what"><b>Behemoth goes live</b> — the first on-chain 4-bit CPU, and TapeOut Protocol Alpha with it.</div></div>
+    <div class="ev"><div class="date">AUG 21, 2026</div><div class="what"><b>$BEM launches</b> — 21 million supply, mining only, no presale, no team allocation.</div></div>
+    <div class="ev"><div class="date">SEP 14, 2026</div><div class="what"><b>The mining contract is sealed forever.</b> The same week, BEM lists on major exchanges.</div></div>
+    <div class="ev"><div class="date">SEP 16, 2026</div><div class="what"><b>DeWEB is born</b> — TapeKit open-sourced, websites straight from BNB Chain.</div></div>
+    <div class="ev"><div class="date">OCT 10, 2026</div><div class="what"><b>TapeCode launches</b> — apps for everyone, built from plain words.</div></div>
+    <div class="ev"><div class="date">NOV 30, 2026</div><div class="what"><b>TapeSwarm unveiled</b> — a swarm of minds on one problem.</div></div>
+    <div class="ev"><div class="date">DEC 8, 2026</div><div class="what"><b>312 monthly developers</b> — ahead of Zcash, closing in on XRP and TRON. And this is still early.</div></div>
+  </div>
+</section>
+
+<section>
+  <h2>The King <span class="gold">said it best</span></h2>
+  <div class="quote">"Making videos is mining."<span>— the spirit of the TapeOut community, where building, creating and playing all count as mining. One founder who builds. One OG who backs the builders. A community that shows up every day.</span></div>
+</section>
+
+<section>
+  <h2>Why I <span class="gold">build here</span></h2>
+  <div class="journey">
+    <p>I am <b>Saif</b>, a community builder from Bangladesh. I came to TapeOut as a player — Sun Crown, day after day, building walls by day and defending them by night. Then I started making videos about this world, and this community did something I did not expect: it noticed.</p>
+    <p>My TapeSwarm video was quote-posted by Ryan himself, and my first <b>1 BEM</b> arrived in my wallet — earned, not bought. Since then the developers, the team and builders from many countries have become part of my daily life. We even met in real life, a park full of builders wearing the King's colours.</p>
+    <p>That is what TapeOut means to me. It is not only a protocol. It is proof that a kid with an idea, and ordinary people with phones, can build a world together — one transistor at a time.</p>
+  </div>
+</section>
+
+</div>
+
+<footer>
+  <div class="big">One token = one transistor. One builder = one miner.</div>
+  <div>Made by a TapeOut community builder · <a href="https://x.com/KayumSheer">@KayumSheer</a> · <a href="https://x.com/0x_Titanium">@0x_Titanium</a></div>
+  <div style="margin-top:6px;">Not financial advice. Numbers from public TapeOut community sources, Dec 2026.</div>
+</footer>
+
+</body>
+</html>
