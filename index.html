@@ -52,6 +52,12 @@
   .journey{ background:linear-gradient(135deg,#141033,#0e1220); border:1px solid var(--line); border-radius:20px; padding:34px; }
   .journey p{ color:var(--muted); margin-bottom:12px; }
   .journey b{ color:var(--text); }
+  /* GAME */
+  .game{ background:linear-gradient(135deg,#1a1030,#0e1220); border:1px solid var(--gold); border-radius:20px; padding:34px; text-align:center; }
+  .game p{ color:var(--muted); max-width:680px; margin:0 auto 14px; }
+  .game b{ color:var(--text); }
+  .playbtn{ display:inline-block; margin-top:12px; background:var(--gold); color:#14100a; font-weight:800; font-size:19px; padding:14px 42px; border-radius:999px; letter-spacing:1px; }
+  .playbtn:hover{ background:var(--gold2); }
   /* FOOTER */
   footer{ text-align:center; padding:56px 20px 44px; color:var(--muted); font-size:14px; }
   footer .big{ font-size:18px; color:var(--text); margin-bottom:8px; }
@@ -114,6 +120,24 @@
 </section>
 
 <section>
+  <h2>My first game: <span class="gold">Gate Royale</span></h2>
+  <p class="lead">Built by me with TapeCode and deployed on-chain on December 10, 2026. No server, no download, no wallet needed to play — the whole game lives inside a circuit at <b>1.1504.tape</b>.</p>
+  <div class="game">
+    <div style="font-size:44px;">🎮</div>
+    <h3 style="font-size:26px; margin:8px 0 10px;">GATE ROYALE</h3>
+    <p>Move with the joystick and auto-fire at waves of AI enemies on a living circuit board. <b>Every kill gives +10 Gates.</b> The safe zone keeps shrinking and the enemies keep getting stronger. Collect <b>2,251 Gates</b> to wake the mechanical heart of Behemoth.</p>
+    <p>My own record so far: <b>1,470 Gates, 147 kills</b>. Reaching 2,251 is hard. Maybe you can do it.</p>
+    <a class="playbtn" href="https://1-1504.tapekit.org/" target="_blank" rel="noopener">▶ PLAY NOW</a>
+    <div class="stats" style="margin-top:26px;">
+      <div class="stat"><div class="num">2,251</div><div class="lbl">Gates to collect and win</div></div>
+      <div class="stat"><div class="num">+10</div><div class="lbl">Gates for every enemy you defeat</div></div>
+      <div class="stat"><div class="num">0</div><div class="lbl">Servers — the game runs fully on-chain</div></div>
+      <div class="stat"><div class="num">1,470</div><div class="lbl">My best score. Beat it if you can</div></div>
+    </div>
+  </div>
+</section>
+
+<section>
   <h2>From day one <span class="gold">to today</span></h2>
   <div class="tl">
     <div class="ev"><div class="date">AUG 15, 2026</div><div class="what"><b>Behemoth goes live</b> — the first on-chain 4-bit CPU, and TapeOut Protocol Alpha with it.</div></div>
@@ -123,6 +147,7 @@
     <div class="ev"><div class="date">OCT 10, 2026</div><div class="what"><b>TapeCode launches</b> — apps for everyone, built from plain words.</div></div>
     <div class="ev"><div class="date">NOV 30, 2026</div><div class="what"><b>TapeSwarm unveiled</b> — a swarm of minds on one problem.</div></div>
     <div class="ev"><div class="date">DEC 8, 2026</div><div class="what"><b>312 monthly developers</b> — ahead of Zcash, closing in on XRP and TRON. And this is still early.</div></div>
+    <div class="ev"><div class="date">DEC 10, 2026</div><div class="what"><b>Gate Royale goes live</b> — the author of this page ships his first on-chain game, built with TapeCode. Ryan quote-posts it within a minute: "TapeCode! Everyone is a creator!"</div></div>
   </div>
 </section>
 
